@@ -1,6 +1,6 @@
 # Radiosonde Hunting with Ra
-<a href="url"><img src="images/boxview_front.png" width="200" ></a>
-<a href="url"><img src="images/top1proc.png" width="400" ></a>
+<a href="images/boxview_front.png"><img src="images/boxview_front.png" width="200" ></a>
+<a href="images/top1proc.png"><img src="images/top1proc.png" width="400" ></a>
 
 There are numerous ways to build a setup for receiving/decoding radiosondes like the ones from Vaisala or Graw. Most people use either a conventional analog FM receiver or an SDR as the front end to decoder software such as [SondeMonitor](https://www.coaa.co.uk/sondemonitor.htm), the [dxlAPRS](https://github.com/oe5hpm/dxlAPRS) software collection, or the ["Zilog Decoder"](https://github.com/rs1729/RS). 
 Such setups can be made as compact and reliable as can be. Nothing is missing for a successful sonde hunt.
