@@ -1,5 +1,38 @@
+# Radiosonde Hunting with Ra
+<a href="url"><img src="images/boxview_front.png" width="200" ></a>
+<a href="url"><img src="images/top1proc.png" width="400" ></a>
+
+There are numerous ways to build a setup for receiving/decoding radiosondes like the ones from Vaisala or Graw. Most people use either a conventional analog FM receiver or an SDR as the front end to decoder software such as [SondeMonitor](https://www.coaa.co.uk/sondemonitor.htm), the [dxlAPRS](https://github.com/oe5hpm/dxlAPRS) software collection, or the ["Zilog Decoder"](https://github.com/rs1729/RS). 
+Such setups can be made as compact and reliable as can be. Nothing is missing for a successful sonde hunt.
+
+Yet if you have a sense of luxury, you may have this on your wishlist:
+
+  * Compact pocket-sized battery powered setup.
+  * Sensitive receiver with high dynamic range to handle weak signals while still being able to close in on sondes on the ground with no extra attenuators to the receiver frontend.
+  * No cables.
+  * Decode all common radiosondes without the need for a possibly bulky laptop or tablet.
+  * Visualize results (flight path on a map, receive signal strength, etc) on what most people carry with them anyway: A smartphone.
+
+This is where Ra comes into play. It offers
+
+  * Compact enclosure which contains a receiver with SMA connection, a microcontroller to run the decoder software, a Bluetooth LE link to connect to the smartphone, a battery compartment for two AAA NiMH cells, and a USB port for charger connection.
+  * Single-channel FSK receiver for the 400-406 MHz radiosonde band, based Analog Devices ADF7021-N.
+  * TCXO reference oscillator for high frequency stability.
+  * NXP LPC54114 Cortex-M4/M0+ dual core microcontroller. It runs the decoder algorithm for the sondes, plus DSP algorithms when connecting to the radio via a PDM port for analog modulation modes (AFSK).
+  * Battery power managememt, including on-board charger.
+
+The related Android app comes with these features:
+
+  * Track one or more sondes on a map (multiple sondes use time multiplexing).
+  * Local map rendering, no network connection required for flight path visualization.
+  * Manages automatic download of ephemerides (Rinex data) into the Ra receiver box for Vaisala RS92 GPS position solution (requires network connection).
+  * By a single screen touch can show an up-to-date landing prediction on the map (requires network connection).
+  * Shows a receive signal strength gauge required for closing in on sondes with a directional antenna.
+
+
+
 ## Schematic
-[Schematic](files/ra2_schematic.pdf "Ra2 Schematic PDF")
+[Schematic of 2<sup>nd</sup> prototype run ("Ra2")](files/ra2_schematic.pdf "Ra2 Schematic PDF")
 
 ## Manufacturing Data (Gerber)
-[Gerber](files/ra2_gerber.zip "Ra2 Gerber Data ZIP")
+[Gerber of 2<sup>nd</sup> prototype run ("Ra2")](files/ra2_gerber.zip "Ra2 Gerber Data ZIP")
