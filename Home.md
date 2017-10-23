@@ -13,13 +13,13 @@ Yet if you have a sense of luxury, you may have this on your wishlist:
   * Decode all common radiosondes without the need for a possibly bulky laptop or tablet.
   * Visualize results (flight path on a map, receive signal strength, etc) on what most people carry with them anyway: A smartphone.
 
-This is where Ra comes into play. It offers
+This is where Ra comes into play. It offers a compact enclosure which contains a receiver with SMA connection, a microcontroller to run the decoder software, a Bluetooth LE link to connect to the smartphone, a battery compartment for two AAA NiMH cells, and a USB port for charger connection.
 
-  * Compact enclosure which contains a receiver with SMA connection, a microcontroller to run the decoder software, a Bluetooth LE link to connect to the smartphone, a battery compartment for two AAA NiMH cells, and a USB port for charger connection.
   * Single-channel FSK receiver for the 400-406 MHz radiosonde band, based Analog Devices ADF7021-N.
+  * LNA with a bypass mode that provides enough attenuation to handle signals up to -34 dBm.
   * TCXO reference oscillator for high frequency stability.
   * NXP LPC54114 Cortex-M4/M0+ dual core microcontroller. It runs the decoder algorithm for the sondes, plus DSP algorithms when connecting to the radio via a PDM port for analog modulation modes (AFSK).
-  * Battery power managememt, including on-board charger.
+  * Battery power management, including on-board charger.
 
 The related Android app comes with these features:
 
