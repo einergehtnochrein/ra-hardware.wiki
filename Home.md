@@ -39,6 +39,7 @@ The related Android app comes with these features:
 [Gerber of 2<sup>nd</sup> prototype run ("Ra2")](files/ra2_gerber.zip "Ra2 Gerber Data ZIP")
 
 ## Android App (temporarily here, need to set up a repository for the code...)
+[App V20](files/app/ra-20.zip "Ra app V20")<br>
 [App V19](files/app/ra-19.zip "Ra app V19")
 
 > For unknown reasons my Android Studio would not let me create a signed APK this time. The only way out was to create a new signing key.
