@@ -39,6 +39,9 @@ The related Android app comes with these features:
 [Gerber of 2<sup>nd</sup> prototype run ("Ra2")](files/ra2_gerber.zip "Ra2 Gerber Data ZIP")
 
 ## Android App (temporarily here, need to set up a repository for the code...)
+[App V22](files/app/ra-22.zip "Ra app V22")<br>
+> Add support for Meteomodem PilotSonde. Requires firmware 32.0 or higher.<br>
+
 [App V21](files/app/ra-21.zip "Ra app V21")<br>
 > Remove magnetometer test code.<br>
 > Select between slow and fast GPS updates.
