@@ -39,6 +39,10 @@ The related Android app comes with these features:
 [Gerber of 2<sup>nd</sup> prototype run ("Ra2")](files/ra2_gerber.zip "Ra2 Gerber Data ZIP")
 
 ## Android App (temporarily here, need to set up a repository for the code...)
+[App V24](files/app/ra-24.zip "Ra app V24")<br>
+> M10: Suppress invalid GPS positions.<br>
+> Spectrum view: Allow zoom-in, and adjust update rate depending on spectrum span.<br>
+
 [App V23.1](files/app/ra-23.1.zip "Ra app V23.1")<br>
 > M10: Show more parameters (ground speed, temperature).<br>
 > Prediction during ascent now also shows predicted ascent path (dashed line) assuming a burst altitude of 30000m. Above 30000m the assumed burst altitude is increased in steps of 2000m.<br>
