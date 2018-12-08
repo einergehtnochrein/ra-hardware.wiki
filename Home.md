@@ -33,10 +33,18 @@ The related Android app comes with these features:
 
 
 ## Schematic
-[Schematic of 2<sup>nd</sup> prototype run ("Ra2")](files/ra2_schematic.pdf "Ra2 Schematic PDF")
+
+### First release on GitHub
+[Schematic of 2<sup>nd</sup> prototype run ("Ra2")](files/ra2_schematic.pdf "Ra2 Schematic PDF")<br>
+
+### Bugfix Version
+This new version "Ra2fix" incorporates the modifications that were necessary to fix issues with revision "Ra2". It should also enable an improved battery voltage measurement and an increased battery charging current. (testing still to be done)<br>
+[Schematic of 3<sup>rd</sup> prototype run ("Ra2fix")](files/ra2fix_schematic.pdf "Ra2fix Schematic PDF")
+
 
 ## Manufacturing Data (Gerber)
-[Gerber of 2<sup>nd</sup> prototype run ("Ra2")](files/ra2_gerber.zip "Ra2 Gerber Data ZIP")
+[Gerber of 2<sup>nd</sup> prototype run ("Ra2")](files/ra2_gerber.zip "Ra2 Gerber Data ZIP")<br>
+[Gerber of 3<sup>rd</sup> prototype run ("Ra2fix")](files/ra2fix_gerber.zip "Ra2fix Gerber Data ZIP")
 
 ## Android App (temporarily here, need to set up a repository for the code...)
 [App V24](files/app/ra-24.zip "Ra app V24")<br>
