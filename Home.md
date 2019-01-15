@@ -45,6 +45,9 @@ This new version "Ra2fix" incorporates the modifications that were necessary to 
 [Bill of Material](files/ra2fix_bom_github_excel.xlsx "Ra2fix BoM")<br>
 [Component Placement (Top)](files/ra2fix_top.pdf "Ra2fix Placement Top")<br>
 [Component Placement (Bottom)](files/ra2fix_bot.pdf "Ra2fix Placement Bottom")<br>
+<br>
+[Assembly Instructions (incomplete)](assembly_instructions)
+
 
 ## Android App (temporarily here, need to set up a repository for the code...)
 [App V24](files/app/ra-24.zip "Ra app V24")<br>
