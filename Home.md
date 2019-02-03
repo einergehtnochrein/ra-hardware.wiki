@@ -50,6 +50,9 @@ This new version "Ra2fix" incorporates the modifications that were necessary to 
 
 
 ## Android App (temporarily here, need to set up a repository for the code...)
+[App V24.1](files/app/ra-24.1.zip "Ra app V24.1")<br>
+> Add support for multiple languages. Default is now English. Switches to German if this is selected as the Android system language.<br>
+
 [App V24](files/app/ra-24.zip "Ra app V24")<br>
 > M10: Suppress invalid GPS positions.<br>
 > Spectrum view: Allow zoom-in, and adjust update rate depending on spectrum span.<br>
