@@ -50,6 +50,11 @@ This new version "Ra2fix" incorporates the modifications that were necessary to 
 
 
 ## Android App (temporarily here, need to set up a repository for the code...)
+[App V25](files/app/ra-25.zip "Ra app V25")<br>
+> RS41: Show kill timer countdown.<br>
+> Add support for Meisei sonde (requires firmware &ge; 35.0).<br>
+> (Map) Tile size fixed to 1024
+
 [App V24.1](files/app/ra-24.1.zip "Ra app V24.1")<br>
 > Add support for multiple languages. Default is now English. Switches to German if this is selected as the Android system language.<br>
 
