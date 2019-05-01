@@ -50,6 +50,10 @@ This new version "Ra2fix" incorporates the modifications that were necessary to 
 
 
 ## Android App (temporarily here, need to set up a repository for the code...)
+[App V26](files/app/ra-26.zip "Ra app V26")<br>
+> Meisei iMS-100: Show serial number (use firmware &ge; 35.1).<br>
+> Misc: Notifications now also work on Android 8 (Firmware and ephemerides download should work there now).
+
 [App V25](files/app/ra-25.zip "Ra app V25")<br>
 > RS41: Show kill timer countdown.<br>
 > Add support for Meisei sonde (requires firmware &ge; 35.0).<br>
