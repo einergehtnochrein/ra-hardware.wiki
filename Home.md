@@ -50,6 +50,10 @@ This new version "Ra2fix" incorporates the modifications that were necessary to 
 
 
 ## Android App (temporarily here, need to set up a repository for the code...)
+[App V27](files/app/ra-27.zip "Ra app V27")<br>
+> Meisei/RS41: Some improvements in heard list display.<br>
+> Misc: Fix firmware download progress bar on Android 8 (Oreo).
+
 [App V26](files/app/ra-26.zip "Ra app V26")<br>
 > Meisei iMS-100: Show serial number (use firmware &ge; 35.1).<br>
 > Misc: Notifications now also work on Android 8 (Firmware and ephemerides download should work there now).
