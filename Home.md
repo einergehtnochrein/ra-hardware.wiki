@@ -42,7 +42,7 @@ The related Android app comes with these features:
 This new version "Ra2fix" incorporates the modifications that were necessary to fix issues with revision "Ra2". It should also enable an improved battery voltage measurement and an increased battery charging current. (testing still to be done)<br>
 [Schematic of 3<sup>rd</sup> prototype run ("Ra2fix")](files/ra2fix_schematic.pdf "Ra2fix Schematic PDF")<br>
 [Gerber of 3<sup>rd</sup> prototype run ("Ra2fix")](files/ra2fix_gerber.zip "Ra2fix Gerber Data ZIP")<br>
-[Bill of Material](files/ra2fix_bom_github_excel.xlsx "Ra2fix BoM")<br>
+[Bill of Material](files/ra2fix_bom_github_excel.xlsx "Ra2fix BoM") (updated 2019-08-11:  Three components changed)<br>
 [Component Placement (Top)](files/ra2fix_top.pdf "Ra2fix Placement Top")<br>
 [Component Placement (Bottom)](files/ra2fix_bot.pdf "Ra2fix Placement Bottom")<br>
 <br>
