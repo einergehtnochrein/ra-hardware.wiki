@@ -48,8 +48,15 @@ This new version "Ra2fix" incorporates the modifications that were necessary to 
 <br>
 [Assembly Instructions (incomplete)](assembly_instructions)
 
+## Software Installation
+[Installation Instructions](app_installation) (incomplete)
 
-## Android App (temporarily here, need to set up a repository for the code...)
+## Android App
+***(temporarily here, need to set up a repository for the code...)***
+
+[App V27-hotfix](files/app/ra-27-hotfix.zip "Ra app V27-hotfix")<br>
+> Misc: Fix flight path prediction an Android 9.
+
 [App V27](files/app/ra-27.zip "Ra app V27")<br>
 > Meisei/RS41: Some improvements in heard list display.<br>
 > Misc: Fix firmware download progress bar on Android 8 (Oreo).
