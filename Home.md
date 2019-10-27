@@ -54,6 +54,13 @@ This new version "Ra2fix" incorporates the modifications that were necessary to 
 ## Android App
 ***(temporarily here, need to set up a repository for the code...)***
 
+[App V28](files/app/ra-28.zip "Ra app V28")<br>
+> RS92: Warn about outdated ephemeris data when app is started. (requires firmware &ge; 37.0)<br>
+> All sondes: (perhaps) improved sink rate estimation.<br>
+> Map: Own GPS position: Only off/on(fast, 1s) instead of off/on(slow, 10s)/on(fast, 1s).<br>
+> Map: After a (Tawhiri) prediction: Show estimated time left until landing.<br>
+> Misc: Show BL652 firmware version in "About" dialog.<br>
+
 [App V27-hotfix](files/app/ra-27-hotfix.zip "Ra app V27-hotfix")<br>
 > Misc: Fix flight path prediction an Android 9.
 
