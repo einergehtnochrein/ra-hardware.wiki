@@ -54,6 +54,11 @@ This new version "Ra2fix" incorporates the modifications that were necessary to 
 ## Android App
 ***(temporarily here, need to set up a repository for the code...)***
 
+[App V28.1](files/app/ra-28.1.zip "Ra app V28.1")<br>
+> C50: Show status of sonde state machine<br>
+> Jinyang: Add support for RSG-20A sonde.<br>
+> Misc: Update for Mapsforge libraries (0.13) appears to fix issues with hillshading on some Android versions.<br>
+
 [App V28](files/app/ra-28.zip "Ra app V28")<br>
 > RS92: Warn about outdated ephemeris data when app is started. (requires firmware &ge; 37.0)<br>
 > All sondes: (perhaps) improved sink rate estimation.<br>
