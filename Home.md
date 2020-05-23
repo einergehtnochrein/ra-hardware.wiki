@@ -54,6 +54,9 @@ This new version "Ra2fix" incorporates the modifications that were necessary to 
 ## Android App
 ***(temporarily here, need to set up a repository for the code...)***
 
+[App V30](files/app/ra-30.zip "Ra app V30")<br>
+> Meteomodem: Add support for M20 sonde.<br>
+
 [App V29](files/app/ra-29.zip "Ra app V29")<br>
 > C50: Show firmware version, sensor boom serial number, GPS interference.<br>
 > Misc: Change URL for Ephemeris download.<br>
