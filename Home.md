@@ -54,6 +54,10 @@ This new version "Ra2fix" incorporates the modifications that were necessary to 
 ## Android App
 ***(temporarily here, need to set up a repository for the code...)***
 
+[App V31](files/app/ra-31.zip "Ra app V31")<br>
+> RS41: Show new data fields (reference area temperature, dew point, ...).<br>
+> RINEX: Fix for changes in RINEX file source (bkg.bund.de)
+
 [App V30](files/app/ra-30.zip "Ra app V30")<br>
 > Meteomodem: Add support for M20 sonde.<br>
 
