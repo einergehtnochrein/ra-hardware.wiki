@@ -54,6 +54,11 @@ This new version "Ra2fix" incorporates the modifications that were necessary to 
 ## Android App
 ***(temporarily here, need to set up a repository for the code...)***
 
+[App V33](files/app/ra-33.zip "Ra app V33")<br>
+> RS41: Improve XDATA display.<br>
+> IMET: Log raw data.<br>
+> More flexible RINEX download (URL in Settings, local GZIP deflater)
+
 [App V32](files/app/ra-32.zip "Ra app V32")<br>
 > RS41: Show number of XDATA instruments
 
