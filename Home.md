@@ -54,6 +54,11 @@ This new version "Ra2fix" incorporates the modifications that were necessary to 
 ## Android App
 ***(temporarily here, need to set up a repository for the code...)***
 
+[App V34](files/app/ra-34.zip "Ra app V34")<br>
+> RS41: Improve XDATA display.<br>
+> Fix prediction in case of broken T sensor.<br>
+> Preliminary support for MRZ sonde (firmware 45.0).
+
 [App V33](files/app/ra-33.zip "Ra app V33")<br>
 > RS41: Improve XDATA display.<br>
 > IMET: Log raw data.<br>
