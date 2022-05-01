@@ -54,6 +54,15 @@ This new version "Ra2fix" incorporates the modifications that were necessary to 
 ## Android App
 ***(temporarily here, need to set up a repository for the code...)***
 
+[App V35](files/app/ra-35.zip "Ra app V35")<br>
+> Jinyang/MRZ: Add missing RX list delete function.<br>
+> RS92: Add raw log function.<br>
+> DFM: Show EVPE in RX list.<br>
+> MRZ: Update RX list layout.<br>
+> MRZ: Add raw log function.<br>
+> Many build system updates to address deprecated features.<br>
+> Update mapsforge libraries to 0.17
+
 [App V34](files/app/ra-34.zip "Ra app V34")<br>
 > RS41: Improve XDATA display.<br>
 > Fix prediction in case of broken T sensor.<br>
