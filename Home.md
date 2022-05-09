@@ -54,6 +54,9 @@ This new version "Ra2fix" incorporates the modifications that were necessary to 
 ## Android App
 ***(temporarily here, need to set up a repository for the code...)***
 
+[App V35.1](files/app/ra-35.1.zip "Ra app V35.1")<br>
+> Fix app crash due to Bluetooth permission issue on Android 12.<br>
+
 [App V35](files/app/ra-35.zip "Ra app V35")<br>
 > Jinyang/MRZ: Add missing RX list delete function.<br>
 > RS92: Add raw log function.<br>
