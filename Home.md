@@ -54,6 +54,11 @@ This new version "Ra2fix" incorporates the modifications that were necessary to 
 ## Android App
 ***(temporarily here, need to set up a repository for the code...)***
 
+[App V36](files/app/ra-36.zip "Ra app V36")<br>
+> iMet-4: Improve heard list appearance.<br>
+> M20: Add XDATA.<br>
+> Add new sonde CF-06-AH (select "Asia1").
+
 [App V35.1](files/app/ra-35.1.zip "Ra app V35.1")<br>
 > Fix app crash due to Bluetooth permission issue on Android 12.<br>
 
