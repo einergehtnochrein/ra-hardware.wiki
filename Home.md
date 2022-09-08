@@ -54,6 +54,9 @@ This new version "Ra2fix" incorporates the modifications that were necessary to 
 ## Android App
 ***(temporarily here, need to set up a repository for the code...)***
 
+[App V37](files/app/ra-37.zip "Ra app V37")<br>
+> Add new sonde GTH3 (select "Asia1").
+
 [App V36](files/app/ra-36.zip "Ra app V36")<br>
 > iMet-4: Improve heard list appearance.<br>
 > M20: Add XDATA.<br>
