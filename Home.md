@@ -54,6 +54,13 @@ This new version "Ra2fix" incorporates the modifications that were necessary to 
 ## Android App
 ***(temporarily here, need to set up a repository for the code...)***
 
+[App V38](files/app/ra-38.zip "Ra app V38")<br>
+> Add new sonde Vikram PS-B3.
+> URL for "Tawhiri" predictor now configurable in the Settings.<br><br>
+  **NOTE**: The previously use predictor on "cusf.co.uk" is shutting down by the end of September 2022.<br>
+  *Thanks to you guys for providing this service flawlessly for so many years!*<br>
+  **sondehub.org** is kindly providing a 100% compatible replacement. Their server address is set as the default in the *Settings* page.
+
 [App V37](files/app/ra-37.zip "Ra app V37")<br>
 > Add new sonde GTH3 (select "Asia1").
 
