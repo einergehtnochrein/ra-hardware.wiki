@@ -54,6 +54,9 @@ This new version "Ra2fix" incorporates the modifications that were necessary to 
 ## Android App
 ***(temporarily here, need to set up a repository for the code...)***
 
+[App V39](files/app/ra-39.zip "Ra app V39")<br>
+> Add new sonde iMet-54.
+
 [App V38](files/app/ra-38.zip "Ra app V38")<br>
 > Add new sonde Vikram PS-B3.<br>
 > URL for "Tawhiri" predictor now configurable in the Settings.<br><br>
