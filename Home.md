@@ -54,6 +54,9 @@ This new version "Ra2fix" incorporates the modifications that were necessary to 
 ## Android App
 ***(temporarily here, need to set up a repository for the code...)***
 
+[App V39.1](files/app/ra-39.1.zip "Ra app V39.1")<br>
+> Fix bug on Android version 6
+
 [App V39](files/app/ra-39.zip "Ra app V39")<br>
 > Add new sonde iMet-54.
 
