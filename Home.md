@@ -54,6 +54,12 @@ This new version "Ra2fix" incorporates the modifications that were necessary to 
 ## Android App
 ***(temporarily here, need to set up a repository for the code...)***
 
+[App V40.0](files/app/ra-40.0.zip "Ra app V40.0")<br>
+> Add support for Windsond S1 sonde.<br>
+> RS41: Show firmware version and main PCB name.<br>
+> Add control button for audio monitor.<br>
+> Hide S-meter when spectrum is shown.
+
 [App V39.1](files/app/ra-39.1.zip "Ra app V39.1")<br>
 > Fix bug on Android version 6
 
