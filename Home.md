@@ -54,6 +54,10 @@ This new version "Ra2fix" incorporates the modifications that were necessary to 
 ## Android App
 ***(temporarily here, need to set up a repository for the code...)***
 
+[App V40.1](files/app/ra-40.1.zip "Ra app V40.1")<br>
+> Improvement on dashboard view for low resolution screen with big fonts.<br>
+> Startup a bit more reliable (BLE connection to Ra).
+
 [App V40.0](files/app/ra-40.0.zip "Ra app V40.0")<br>
 > Add support for Windsond S1 sonde.<br>
 > RS41: Show firmware version and main PCB name.<br>
