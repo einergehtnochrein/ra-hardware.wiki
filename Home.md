@@ -52,7 +52,12 @@ This new version "Ra2fix" incorporates the modifications that were necessary to 
 [Installation Instructions](app_installation) (incomplete)
 
 ## Android App
-***(temporarily here, need to set up a repository for the code...)***
+
+The app source code and all new APK releases are available from the [ra-app](https://github.com/einergehtnochrein/ra-app) Github repository.
+
+APK download link for version 41.0: [App V41.0](https://github.com/einergehtnochrein/ra-app/releases/download/41.0/ra-41.0.apk) ([Release Notes](https://github.com/einergehtnochrein/ra-app/releases/tag/41.0))
+
+### Old app releases (based on the toxic code base) below
 
 [App V40.1](files/app/ra-40.1.zip "Ra app V40.1")<br>
 > Improvement on dashboard view for low resolution screen with big fonts.<br>
